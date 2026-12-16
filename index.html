@@ -89,8 +89,38 @@
             Ⅱ
         </button>
 
-        <!-- ON-SCREEN DRIVING CONTROLS -->
-        <div class="mobile-controls" id="drivingControls">
+
+<!-- VISIBLE DRIVING CONTROLLER -->
+<div id="drivingControls">
+
+    <div class="steering-panel">
+        <div class="controller-label">STEERING</div>
+
+        <button type="button" class="game-control left-control"
+                data-control="left">◀</button>
+
+        <button type="button" class="game-control right-control"
+                data-control="right">▶</button>
+    </div>
+
+    <div class="pedal-panel">
+
+        <button type="button" class="game-control brake-control"
+                data-control="brake">
+            ▼
+            <span>BRAKE</span>
+        </button>
+
+        <button type="button" class="game-control gas-control"
+                data-control="accelerate">
+            ▲
+            <span>ACCELERATE</span>
+        </button>
+
+    </div>
+
+</div>
+
 
             <!-- STEERING -->
             <div class="steering-controls">
