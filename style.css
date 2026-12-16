@@ -111,3 +111,131 @@
         height: 52px;
     }
 }
+
+/* =================================
+   FORCE VISIBLE GAME CONTROLLERS
+================================= */
+
+.game-area {
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+#gameCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+#drivingControls {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: absolute !important;
+    z-index: 1000 !important;
+    bottom: 18px !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    padding: 0 20px !important;
+    box-sizing: border-box !important;
+    justify-content: space-between !important;
+    align-items: flex-end !important;
+    pointer-events: none !important;
+}
+
+.steering-panel,
+.pedal-panel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    pointer-events: auto !important;
+}
+
+.steering-panel {
+    flex-direction: column;
+}
+
+.pedal-panel {
+    flex-direction: row;
+}
+
+.controller-label {
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    text-shadow: 0 2px 5px black;
+    margin-bottom: 3px;
+}
+
+.game-control {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 68px !important;
+    height: 68px !important;
+    border-radius: 50% !important;
+    border: 3px solid white !important;
+    color: white !important;
+    font-size: 25px !important;
+    font-weight: bold !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    cursor: pointer !important;
+    touch-action: none !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,.5) !important;
+    pointer-events: auto !important;
+}
+
+.game-control span {
+    font-size: 9px;
+    margin-top: 2px;
+}
+
+.left-control,
+.right-control {
+    background: #087bd5 !important;
+}
+
+.brake-control {
+    background: #d62828 !important;
+}
+
+.gas-control {
+    background: #119447 !important;
+    width: 82px !important;
+    height: 82px !important;
+}
+
+.game-control.active {
+    transform: scale(.88);
+    filter: brightness(1.5);
+}
+
+@media(max-width: 600px) {
+    #drivingControls {
+        padding: 0 10px !important;
+        bottom: 12px !important;
+    }
+
+    .steering-panel,
+    .pedal-panel {
+        gap: 7px !important;
+    }
+
+    .game-control {
+        width: 53px !important;
+        height: 53px !important;
+        font-size: 20px !important;
+    }
+
+    .gas-control {
+        width: 65px !important;
+        height: 65px !important;
+    }
+}
